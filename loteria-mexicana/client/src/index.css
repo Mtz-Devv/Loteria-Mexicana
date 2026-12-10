@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+html, body, #root { min-height: 100%; }
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: #f5f2eb;
+  color: #1c2826;
+}
+
+/* En la capa "components" para que las utilidades de Tailwind puedan sobrescribirlas. */
+@layer components {
+  /* Superficie blanca simple para paneles y tarjetas */
+  .surface {
+    background: #ffffff;
+    border: 1px solid #d6d3c9;
+    border-radius: 4px;
+  }
+
+  /* Botón plano */
+  .action-btn {
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .action-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}

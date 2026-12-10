@@ -1,0 +1,17 @@
+{
+  "name": "loteria-mexicana",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Lotería Mexicana web: React + Vite + Tailwind (cliente) y Express (API REST + Long Polling)",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -n api,web -c yellow,magenta \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "dev:client": "npm run dev --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
